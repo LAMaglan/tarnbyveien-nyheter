@@ -1,12 +1,10 @@
 [tool.poetry]
 name = "tarnbyveien-nyheter"
-version = "0.1.0"
-description = "Extract news about tarnbyveien housing association"
 authors = ["Luigi Maglanoc"]
-readme = "README.md"
+package-mode = false
 
 [tool.poetry.dependencies]
-python = "~3.8"
+python = "^3.11"
 urlopen = "^1.0.0"
 beautifulsoup4 = "^4.12.2"
 bs4 = "^0.0.1"
