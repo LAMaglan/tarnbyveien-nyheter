@@ -28,7 +28,7 @@ jobs:
       - name: poetry setup
         uses: abatilo/actions-poetry@v2
         with:
-          poetry-version: 1.4.0
+          poetry-version: 2.2.1
           
       - name: install dependencies
         run: poetry install
